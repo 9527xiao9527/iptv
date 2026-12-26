@@ -356,4 +356,4 @@ http://192.168.1.8:35455/huya/11274154
 
 
 #EXTINF:-1 tvg-name="农民频道" tvg-logo="https://live.fanmingming.cn/tv/河北卫视.png" group-title="河北综合",农民频道
-https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1798264201&k=6e164257dcca2a4ee550b9e9f4f1b091
+https://tv.pull.hebtv.com/jishi/nongminpindao.m3u8?t=1798267801&k=eb557f2b14ee7b78a8a284148d15565a
